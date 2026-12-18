@@ -1,6 +1,6 @@
 # WeatherPulse
 
-Full-stack weather dashboard built by **Akshat Raj** with an **ASP.NET Core** Web API backend (`WeatherPulse.Server`) and an **Angular** frontend (`weatherpulse.client`).
+Full-stack weather dashboard built by **Yoganshu Chauhan** with an **ASP.NET Core** Web API backend (`WeatherPulse.Server`) and an **Angular** frontend (`weatherpulse.client`).
 
 ## Tech Stack
 
